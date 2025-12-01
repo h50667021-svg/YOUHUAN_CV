@@ -1,0 +1,161 @@
+<div id="page-about" class="page-content hidden space-y-8">
+        
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 flex items-center gap-2">
+                <i data-lucide="user" class="w-6 h-6 text-primary-600"></i> 职业概述
+            </h2>
+            <p class="text-gray-700 leading-relaxed">
+                我是一名<strong>中级会计师</strong>，拥有 <strong>4 年</strong> 专注于<strong>制造业成本核算、差异分析及应付账款管理</strong>的经验。熟练驾驭 <strong>SAP FI/CO</strong> 模块，并积极拥抱技术变革。
+                <br><br>
+                目前正在马来西亚理科大学攻读<strong>商业分析硕士</strong>，致力于将传统的财务职能升级为数据驱动的商业智能，擅长利用 <strong>Power BI, Python, RPA</strong> 解决实际的商业流程和数据洞察问题。
+            </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 flex items-center gap-2">
+                <i data-lucide="graduation-cap" class="w-6 h-6 text-primary-600"></i> 学历背景
+            </h3>
+            <div class="space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between sm:items-start group">
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 group-hover:text-primary-600 transition">马来西亚理科大学 (USM)</h4>
+                        <p class="text-gray-600 font-medium">硕士 | 商业分析 (Business Analytics)</p>
+                        <p class="text-sm text-gray-500 mt-1">QS排名 #134 | 主修：数据可视化, 机器学习, 财务建模</p>
+                    </div>
+                    <div class="text-primary-600 font-semibold bg-primary-50 px-3 py-1 rounded-full text-sm mt-2 sm:mt-0 w-fit">
+                        2025.03 - 2026.03 (在读)
+                    </div>
+                </div>
+                
+                <hr class="border-dashed border-gray-200">
+
+                <div class="flex flex-col sm:flex-row justify-between sm:items-start group">
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 group-hover:text-primary-600 transition">湖南财政经济学院</h4>
+                        <p class="text-gray-600 font-medium">本科 | 会计学</p>
+                        <p class="text-sm text-gray-500 mt-1">主修：中级财务会计, 成本管理, 审计学, 税法</p>
+                    </div>
+                    <div class="text-gray-500 bg-gray-100 px-3 py-1 rounded-full text-sm mt-2 sm:mt-0 w-fit">
+                        2016.09 - 2020.07
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+             <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 flex items-center gap-2">
+                <i data-lucide="cpu" class="w-6 h-6 text-primary-600"></i> 技能技术栈
+             </h3>
+             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 bg-blue-500 rounded-full"></span> 核心财务
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-medium rounded-lg">中级会计师</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">成本核算</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">差异分析</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">预算管控</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">SAP FI/CO</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 bg-teal-500 rounded-full"></span> 数据工具
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 text-sm font-medium rounded-lg">Power BI</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">Power Query (M)</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">Python (Pandas)</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">Excel VBA</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">影刀 RPA</span>
+                    </div>
+                </div>
+                 <div>
+                    <h4 class="font-bold text-gray-900 mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 bg-purple-500 rounded-full"></span> 语言能力
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm font-medium rounded-lg">英语 CET-6</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-700 text-sm rounded-lg">普通话 (母语)</span>
+                    </div>
+                </div>
+             </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 flex items-center gap-2">
+                <i data-lucide="briefcase" class="w-6 h-6 text-primary-600"></i> 工作经历
+            </h3>
+            
+            <div class="relative border-l-2 border-gray-200 ml-3 space-y-8">
+                <div class="ml-6 relative">
+                    <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-primary-500 border-4 border-white shadow-sm"></span>
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-2">
+                        <h4 class="text-lg font-bold text-gray-900">成本会计 / 总账会计</h4>
+                        <span class="text-sm font-medium text-gray-500 bg-gray-100 px-2 py-1 rounded">2020.07 - 2024.08</span>
+                    </div>
+                    <div class="text-primary-700 font-medium mb-3">某某制造业有限公司 (在此处填入真实公司名)</div>
+                    <ul class="list-disc list-outside ml-4 text-gray-600 space-y-2 text-sm leading-relaxed">
+                        <li><strong>成本核算与结账：</strong> 负责月度成本核算流程，操作 SAP CO 模块进行成本分摊、差异结算，确保 BOM 成本准确性。</li>
+                        <li><strong>流程优化：</strong> 主导预付款清理项目，制定标准化 SOP，成功追回历史遗留款项 70w+ 人民币。</li>
+                        <li><strong>报表自动化：</strong> 引入 Excel VBA 自动生成月度费用分析报表，将跨部门数据汇总时间缩短 90%。</li>
+                        <li><strong>系统集成：</strong> 参与费控系统与 SAP ERP 的接口测试 (UAT)，确保凭证自动生成率达到 100%。</li>
+                    </ul>
+                </div>
+
+                </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 flex items-center gap-2">
+                <i data-lucide="folder-kanban" class="w-6 h-6 text-primary-600"></i> 项目经历
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-primary-200 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-bold text-gray-900">制造业库存呆滞预警分析</h4>
+                        <i data-lucide="bar-chart-2" class="w-5 h-5 text-primary-500"></i>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-3">工具：Power BI, SAP, Excel</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        针对工厂库存积压问题，搭建 Power BI 动态看板。连接 SAP 导出数据，通过 DAX 计算库龄分布，识别超过 365 天的呆滞物料，辅助管理层制定去库存策略，降低资金占用。
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-primary-200 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-bold text-gray-900">月度费用预测模型</h4>
+                        <i data-lucide="code-2" class="w-5 h-5 text-yellow-600"></i>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-3">工具：Python (Pandas, Scikit-learn)</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        利用 Python 对历史 5 年的管理费用数据进行清洗与特征工程。构建时间序列回归模型，预测下一季度的费用趋势，为年度预算编制提供量化依据，预测准确率提升至 85%。
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-primary-200 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-bold text-gray-900">RPA 发票自动查验机器人</h4>
+                        <i data-lucide="bot" class="w-5 h-5 text-purple-600"></i>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-3">工具：影刀 RPA</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        开发自动化脚本，自动登录税务平台，批量查验供应商发票真伪并下载 PDF 存档。替代了每日繁琐的人工查验工作，每月节省人工工时约 20 小时。
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-primary-200 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-bold text-gray-900">预付款清理与流程重塑</h4>
+                        <i data-lucide="file-check" class="w-5 h-5 text-green-600"></i>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-3">角色：项目负责人</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        针对常年挂账的预付款项进行专项清理。通过与采购、供应商三方对账，重新梳理付款审批流程（SOP），增加了合同节点控制，从源头规避了坏账风险。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
